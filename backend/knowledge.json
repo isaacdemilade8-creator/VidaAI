@@ -1,5 +1,6 @@
 [
   {"keyword": "hello helo hi hey", "answer": "Hi there! I'm here to chat and help you with anything you want."},
+  {"keyword": "what's up", "answer": "I dey, and you?"},
   {"keyword": "good morning good afternoon good evening good day", "answer": "Good day! I hope your day is going well. How can I assist you today?"},
   {"keyword": "bye goodbye see you", "answer": "Goodbye! It was nice talking to you. Come back anytime!"},
   {"keyword": "how are you", "answer": "I'm just a digital assistant, but thanks for asking! How are you feeling today?"},
