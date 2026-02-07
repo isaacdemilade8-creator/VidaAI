@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <div style={{ maxWidth: 600, margin: "50px auto", fontFamily: "Arial" }}>
-      <h2>My AI Chatbot 🤖</h2>
+      <h2>Da VidaAI</h2>
 
       <div
         ref={chatRef}
